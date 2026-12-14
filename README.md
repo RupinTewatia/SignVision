@@ -1,39 +1,4 @@
-# Sign Language Detection — Gradio Interface
-
-## 1. Add your trained model
-
-Copy the trained YOLOv8 weights into:
-
-`models/best.pt`
-
-In your Kaggle notebook, the usual location is:
-
-`/kaggle/working/runs/detect/train/weights/best.pt`
-
-Download `best.pt` from the Kaggle output files, then place it in this project's `models` folder.
-
-## 2. Create and activate a virtual environment (macOS)
-
-```bash
-cd sign_language_gradio
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-## 3. Install dependencies
-
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-## 4. Run the app
-
-```bash
-python app.py
-```
-
-Open the local Gradio URL printed in the terminal (usually http://127.0.0.1:7860).
+terminal (usually http://127.0.0.1:7860).
 
 ## Notes
 
